@@ -1,4 +1,4 @@
-package calculator;
+package com.home.calculator;
 
 public class MainClass {
 
