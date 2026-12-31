@@ -7,8 +7,10 @@ public class MainClass {
 		OurCalCulator ourCalCulator = new OurCalCulator();
 		
 		ourCalCulator.calculate(20, 10, new CalAdd());
+		ourCalCulator.calculate(20, 10, new CalSub());
+		ourCalCulator.calculate(20, 10, new CalMul());
+		ourCalCulator.calculate(20, 10, new CalDiv());
 	
-
 	}
 
 }
